@@ -1,0 +1,29 @@
+{
+ "statement": {
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+   {
+    "name": "ket-qua/v2-mo-hinh.json",
+    "digest": {
+     "sha256": "0a9ef5cd5a54b9355ebd4b17619c0504a1b9a766430a1b585273197e2f5ffa8c"
+    }
+   },
+   {
+    "name": "du-lieu/driverfast-v2.txt",
+    "digest": {
+     "sha256": "85f539fd9d0f550a656d208de4cdfcfeac5d2a030e75d8c0c545921bf79dfa1c"
+    }
+   }
+  ],
+  "predicateType": "https://model_signing/signature/v1.0",
+  "predicate": {
+   "cau_hinh_van_hanh": {
+    "nguong_duyet": "0.50",
+    "dac_trung": "du-lieu/driverfast-v2.txt"
+   },
+   "nguoi_duyet": "UB_AI",
+   "cong": "VAN_HANH"
+  }
+ },
+ "hmac_sha256": "a374f9d6e819075ccc1c907c97de50f5ce54f0912067d9fc1ceab14abcfed184"
+}
